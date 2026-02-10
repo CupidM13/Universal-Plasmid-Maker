@@ -1,0 +1,6 @@
+****** Design_pBR322.txt
+Multiple_Cloning_Site1, BamHI
+Multiple_Cloning_Site2, SalI
+Antibiotic_marker1, TetR_gene
+Antibiotic_marker2, AmpR_gene
+** End of File

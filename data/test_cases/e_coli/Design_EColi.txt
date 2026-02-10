@@ -1,0 +1,6 @@
+****** Design_EColi.txt
+Multiple_Cloning_Site1, HindIII
+Multiple_Cloning_Site2, BamHI
+Antibiotic_marker1, KanR
+Antibiotic_marker2, AmpR_gene
+** End of File
