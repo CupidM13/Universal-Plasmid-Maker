@@ -38,7 +38,14 @@ Universal-Plasmid-Maker/
 
 ## 🚀 Quick Start
 
+⚠️ IMPORTANT SETUP:
+
+1. Run from Root: All commands must be run from the Universal-Plasmid-Maker/ folder.
+2. File Placement: They MUST be somewhere in the Universal-Plasmid-Maker/ folder for a successful run. Preferably, place your custom Genome (.fa) and Design (.txt) files into the data/input/ directory before running. 
+
 **1. Run the Plasmid Maker**
+
+**General Syntax:**
 ```bash
 python src/plasmid_maker.py <path_to_genome.fa> <path_to_design.txt>
 ```
@@ -49,6 +56,13 @@ python src/plasmid_maker.py data/input/pUC19.fa data/input/Design_pUC19.txt
 ```
 
 **2. Verify the Output (Optional)**
+
+**General Syntax:**
+```bash
+python tests/test_verify.py <path_to_constructed_plasmid.fa> --design <path_to_original_design.txt>
+```
+
+**Example:**
 ```bash
 python tests/test_verify.py outputs/pUC19_constructed.fa --design data/input/Design_pUC19.txt
 ```
